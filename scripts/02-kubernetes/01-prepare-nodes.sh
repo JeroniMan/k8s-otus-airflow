@@ -24,7 +24,7 @@ info "Running prepare-nodes playbook..."
 # Run ansible playbook
 ANSIBLE_HOST_KEY_CHECKING=False ansible-playbook \
     -i inventory/hosts.yml \
-    --private-key="${SSH_PRIVATE_KEY_PATH}" \
+    --private-key="$SSH_PRIVATE_KEY_PATH" \
     playbooks/prepare-nodes.yml \
     -v
 
